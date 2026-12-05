@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /Angebot-Bartels-und-Bartels.pdf
